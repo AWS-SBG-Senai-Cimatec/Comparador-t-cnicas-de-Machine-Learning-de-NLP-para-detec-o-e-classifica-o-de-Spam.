@@ -14,11 +14,14 @@ def meu_script():
     
     print(f"Texto original: {texto}")
     print(f"Texto sem espaço: {texto_branco}")
-    print(f"Tamanho do texto: {len(texto_branco)}")
+    print(f"Tamanho do texto: {len(texto_indiferenciavel)}")
     print(f"Texto indiferenciável: {texto_indiferenciavel}")
-    print(f"Contém 'urgente': {'urgente' in texto_indiferenciavel}")
     
     return texto_indiferenciavel
 
 if __name__ == "__main__":
     meu_script()
+<<<<<<< HEAD
+=======
+    
+>>>>>>> a547ca5 (feat: criação do  script de processamento de texto para aula 2)
