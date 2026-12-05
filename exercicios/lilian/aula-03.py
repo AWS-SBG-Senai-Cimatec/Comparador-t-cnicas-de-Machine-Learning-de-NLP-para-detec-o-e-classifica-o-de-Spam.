@@ -12,12 +12,12 @@ def analisar_mensagem(texto):
         "tamanho": tamanho_texto,
         "contem_urgente": contem_urgente, 
     }
-    
+       
 def main():
     mensagens = [" Ola ", "URGENTE", " "]
     for mensagem in mensagens:
         resultado = analisar_mensagem(mensagem)
-        print(f"Entrada: {mensagens} ---> {resultado}")
+        print(f"Entrada: {mensagem} -- {resultado}")
 
 if __name__ == "__main__":
     main()
